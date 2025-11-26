@@ -14,6 +14,8 @@ public class CubeDescription : MonoBehaviour
 
     public Material previewMaterial;
 
+    public Sprite previewSprite;
+
     private Dictionary<Cubeside, Material> cubeContent;
 
     public Dictionary<Cubeside, Material> CubeContent =>

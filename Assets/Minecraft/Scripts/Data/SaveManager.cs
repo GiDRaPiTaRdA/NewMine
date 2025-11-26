@@ -123,7 +123,7 @@ public class SaveManager
         }
         else
         {
-            Debug.LogError("No directory " + dir);
+            Debug.LogWarning("No directory " + dir);
         }
 
         return saves;

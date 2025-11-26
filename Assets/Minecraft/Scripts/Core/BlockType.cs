@@ -14,4 +14,5 @@ public enum BlockType
     FLOVER = 9,
     TALLGRASS = 10,
     NET =11,
+    FIRE = 12
 };

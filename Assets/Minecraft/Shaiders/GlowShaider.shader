@@ -9,7 +9,7 @@ Shader "Glow" {
 		SubShader{
 			Tags { "Queue" = "Transparent" "IgnoreProjector" = "True" "RenderType" = "Transparent" }
 			LOD 100
-			Cull Off
+			Cull Back
 			ZWrite On
 			Blend SrcAlpha OneMinusSrcAlpha
 

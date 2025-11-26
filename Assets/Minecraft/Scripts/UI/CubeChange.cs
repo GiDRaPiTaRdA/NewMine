@@ -24,11 +24,14 @@ public class CubeChange : MonoBehaviour
             CubeDescription description = StaticWorld.Instance.CubeDescriptions[this.blockType.Value];
 
             Material m = description.previewMaterial;
-            Texture2D tex = (Texture2D) m.mainTexture;
 
-            this.image.sprite = Sprite.Create(tex, new Rect(0.0f, 0.0f, tex.width, tex.height), new Vector2(0.5f, 0.5f), 100.0f);
+            //Texture2D tex = (Texture2D) m.mainTexture;
 
-            if (m.HasProperty("_Color")) this.image.color = m.GetColor("_Color");
+            this.image.sprite = description.previewSprite;
+
+            //this.image.sprite = Sprite.Create(tex, new Rect(0.0f, 0.0f, tex.width, tex.height), new Vector2(0.5f, 0.5f), 100.0f);
+
+            if (m!=null&& m.HasProperty("_Color")) this.image.color = m.GetColor("_Color");
 
         }
     }

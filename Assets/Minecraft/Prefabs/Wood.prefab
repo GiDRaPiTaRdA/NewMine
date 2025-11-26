@@ -538,6 +538,7 @@ MonoBehaviour:
   blockKind: 0
   cubeGameObjects: []
   previewMaterial: {fileID: 2100000, guid: 185f21daebc9ee8429de4110e88ded84, type: 2}
+  previewSprite: {fileID: 21300000, guid: 02b8430d867ac514491f6158ee0f520d, type: 3}
 --- !u!1 &9043132798806516470
 GameObject:
   m_ObjectHideFlags: 0

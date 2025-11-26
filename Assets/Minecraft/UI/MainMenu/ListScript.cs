@@ -39,10 +39,11 @@ public class ListScript : MonoBehaviour
 
         string[] saves = SaveManager.Instance.LoadSaves();
 
-        foreach (string save in saves)
-        {
-            this.AddItem(save);
-        }
+        if(saves!=null)
+            foreach (string save in saves)
+            {
+                this.AddItem(save);
+            }
     }
 
     public void AddItem(string saveName)

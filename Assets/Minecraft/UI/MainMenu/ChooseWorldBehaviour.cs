@@ -4,7 +4,6 @@ using System.Collections.Generic;
 using Assets.Minecraft.Scripts.Data;
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.Experimental.UIElements;
 
 public class ChooseWorldBehaviour : MonoBehaviour
 {
@@ -22,7 +21,7 @@ public class ChooseWorldBehaviour : MonoBehaviour
     {
         PopUpManager.Instance.ShowEditField("Enter world name", "WorldName", (worldName) =>
         {
-                this.Play(worldName, LoadMode.Create);
+                this.Play(worldName, LoadMode.Create); 
         });
     }
 

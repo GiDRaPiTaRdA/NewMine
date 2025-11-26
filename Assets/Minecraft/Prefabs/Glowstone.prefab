@@ -609,6 +609,7 @@ MonoBehaviour:
   cubeGameObjects:
   - {fileID: 7788455885129736342}
   previewMaterial: {fileID: 2100000, guid: 46466718ef5237b45a29997c1c8c8790, type: 2}
+  previewSprite: {fileID: 21300000, guid: 14b1661611ce1084397636a31dd3b526, type: 3}
 --- !u!1 &7788455885940242243
 GameObject:
   m_ObjectHideFlags: 0

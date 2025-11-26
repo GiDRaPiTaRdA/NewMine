@@ -78,9 +78,15 @@ namespace Assets.Scripts
                 obj.transform.position *= StaticWorld.K;
                 obj.transform.localScale *= StaticWorld.K;
 
+                // LIGHT
                 Light light = obj.GetComponentInChildren<Light>();
                 if(light!=null)
                     light.range *= StaticWorld.K;
+
+                // PRTICLE SYSTEM
+                ParticleSystem particleSystem = obj.GetComponentInChildren<ParticleSystem>();
+                if (particleSystem != null)
+                    particleSystem.gameObject.transform.localScale *= StaticWorld.K;
 
                 obj.transform.SetParent(this.ParentTransform, false);
 

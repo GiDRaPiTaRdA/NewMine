@@ -35,6 +35,9 @@ public class BlockInteraction : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Keypad2)) this.blockType = (BlockType)11;
 
         if (Input.GetKeyDown(KeyCode.Escape)) Application.Quit();
+
+        if (Input.GetKeyDown(KeyCode.E)) this.blockType++;
+        if (Input.GetKeyDown(KeyCode.Q)) this.blockType--;
     }
 
 
@@ -178,7 +181,7 @@ public class BlockInteraction : MonoBehaviour
 
     public void BlockChange()
     {
-        if ((int)this.blockType != 11)
+        if ((int)this.blockType != 12)
             this.blockType += 1;
         else
             this.blockType = BlockType.GRASS;
